@@ -462,6 +462,34 @@ input, select, textarea, button {
 
 .town-grid h3 { margin: 0 0 0.3rem; }
 
+.tier { margin-top: 2.75rem; }
+
+.tier:first-of-type { margin-top: 1.5rem; }
+
+.county-list,
+.route-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.county-list li,
+.route-list li {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.3rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper-raised);
+  font-weight: 600;
+}
+
+.county-list span { font-weight: 400; color: var(--ink-soft); margin-left: 0.25rem; }
+
 .town-grid p { margin: 0; color: var(--ink-soft); }
 
 .review-layout { display: grid; gap: 1.5rem; }
