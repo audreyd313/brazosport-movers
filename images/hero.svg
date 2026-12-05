@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Placeholder for a photo of the truck">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e4f0ef"/>
+      <stop offset="0.55" stop-color="#f7f3ec"/>
+      <stop offset="1" stop-color="#e7efe4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky)"/>
+  <rect x="36" y="36" width="1128" height="678" rx="28" fill="none" stroke="#8d7b6a" stroke-width="3" stroke-dasharray="10 12"/>
+  <circle cx="600" cy="330" r="210" fill="#efe4d2"/>
+  <rect x="250" y="230" width="420" height="210" rx="8" fill="#123f46"/>
+  <path d="M300 290h320M300 350h320" fill="none" stroke="#f6f1e8" stroke-width="3" opacity="0.55"/>
+  <path d="M670 310h120l100 70v60H670V310z" fill="#1a5c64"/>
+  <rect x="700" y="332" width="92" height="52" rx="4" fill="#f6f1e8"/>
+  <circle cx="360" cy="440" r="40" fill="#17262c"/>
+  <circle cx="360" cy="440" r="16" fill="#f6f1e8"/>
+  <circle cx="830" cy="440" r="40" fill="#17262c"/>
+  <circle cx="830" cy="440" r="16" fill="#f6f1e8"/>
+  <path d="M180 480h840" fill="none" stroke="#c9b8a4" stroke-width="6" stroke-linecap="round"/>
+  <text x="600" y="590" text-anchor="middle" fill="#17262c" font-family="Georgia, 'Times New Roman', serif" font-size="40">Replace with your truck photo</text>
+  <text x="600" y="638" text-anchor="middle" fill="#3e4e55" font-family="Georgia, 'Times New Roman', serif" font-size="22">images/hero.svg</text>
+</svg>

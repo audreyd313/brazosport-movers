@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Placeholder for a photo of the crew">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e7f0ef"/>
+      <stop offset="1" stop-color="#f6f1e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="36" y="36" width="1128" height="828" rx="28" fill="none" stroke="#8d7b6a" stroke-width="3" stroke-dasharray="10 12"/>
+  <circle cx="390" cy="300" r="58" fill="#123f46"/>
+  <rect x="332" y="378" width="116" height="210" rx="28" fill="#123f46"/>
+  <circle cx="810" cy="300" r="58" fill="#1a5c64"/>
+  <rect x="752" y="378" width="116" height="210" rx="28" fill="#1a5c64"/>
+  <rect x="455" y="430" width="290" height="190" rx="10" fill="#9a4318"/>
+  <path d="M600 430v190M455 500h290" fill="none" stroke="#f6f1e8" stroke-width="6" opacity="0.85"/>
+  <text x="600" y="700" text-anchor="middle" fill="#17262c" font-family="Georgia, 'Times New Roman', serif" font-size="40">Replace with a photo of your crew</text>
+  <text x="600" y="748" text-anchor="middle" fill="#3e4e55" font-family="Georgia, 'Times New Roman', serif" font-size="22">images/crew.svg</text>
+</svg>
