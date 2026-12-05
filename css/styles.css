@@ -151,6 +151,17 @@ input, select, textarea, button {
   max-width: 40rem;
 }
 
+.tagline {
+  margin: 0.15rem 0 1rem;
+  max-width: 22em;
+  font-family: var(--serif);
+  font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--tide-deep);
+}
+
 .nowrap { white-space: nowrap; }
 
 .site-header {
@@ -702,9 +713,13 @@ textarea { min-height: 8.5rem; resize: vertical; }
   .header-actions { margin-left: 0.4rem; }
 }
 
+@media (min-width: 860px) {
+  .card-grid.three,
+  .service-list.three { grid-template-columns: repeat(3, 1fr); }
+}
+
 @media (min-width: 1100px) {
   .town-grid { grid-template-columns: 1fr 1fr 1fr; }
-  .card-grid.three { grid-template-columns: 1fr 1fr 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -12,6 +12,7 @@
       email: "Email",
       move_date: "Move date",
       move_from: "Moving from",
+      service: "Service",
       move_to: "Moving to",
       home_size: "Home or job size",
       notes: "Notes"

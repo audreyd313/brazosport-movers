@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-label="Schematic service area of Brazoria County">
+  <title>Brazoria County service area</title>
+  <defs>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e7f3f2"/>
+      <stop offset="1" stop-color="#f6f1e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="640" fill="#f7f3ec"/>
+  <path d="M120 70h620c70 0 140 40 170 110 28 64 40 150 20 230-22 90-90 150-190 170H250c-80-20-130-80-150-160-18-70-10-180 40-250 28-40 70-80 140-100z" fill="url(#land)" stroke="#1a5c64" stroke-width="3"/>
+  <path d="M430 520c80 10 180-10 280-70" fill="none" stroke="#8fb8be" stroke-width="10" stroke-linecap="round"/>
+  <text x="500" y="48" text-anchor="middle" fill="#123f46" font-family="Georgia, serif" font-size="28">Brazoria County</text>
+  <g fill="#17262c" font-family="Georgia, 'Times New Roman', serif" font-size="18">
+    <g><circle cx="430" cy="150" r="5" fill="#1a5c64"/><text x="442" y="156">Pearland</text></g>
+    <g><circle cx="560" cy="175" r="5" fill="#1a5c64"/><text x="572" y="181">Manvel</text></g>
+    <g><circle cx="390" cy="210" r="5" fill="#1a5c64"/><text x="402" y="216">Alvin</text></g>
+    <g><circle cx="470" cy="280" r="6" fill="#9a4318"/><text x="484" y="286" font-size="20" font-weight="700">Angleton</text></g>
+    <g><circle cx="250" cy="300" r="5" fill="#1a5c64"/><text x="262" y="306">West Columbia</text></g>
+    <g><circle cx="200" cy="360" r="5" fill="#1a5c64"/><text x="212" y="366">Danbury</text></g>
+    <g><circle cx="300" cy="390" r="5" fill="#1a5c64"/><text x="312" y="396">Brazoria</text></g>
+    <g><circle cx="170" cy="430" r="5" fill="#1a5c64"/><text x="182" y="436">Sweeny</text></g>
+    <g><circle cx="560" cy="330" r="5" fill="#1a5c64"/><text x="572" y="336">Richwood</text></g>
+    <g><circle cx="640" cy="360" r="5" fill="#1a5c64"/><text x="652" y="366">Oyster Creek</text></g>
+    <g><circle cx="700" cy="330" r="5" fill="#1a5c64"/><text x="712" y="336">Lake Jackson</text></g>
+    <g><circle cx="760" cy="390" r="5" fill="#1a5c64"/><text x="772" y="396">Clute</text></g>
+    <g><circle cx="720" cy="460" r="5" fill="#1a5c64"/><text x="732" y="466">Freeport</text></g>
+    <g><circle cx="820" cy="500" r="5" fill="#1a5c64"/><text x="700" y="530">Surfside Beach</text></g>
+  </g>
+  <text x="500" y="600" text-anchor="middle" fill="#3e4e55" font-family="Georgia, serif" font-size="16">Towns we serve. Not a street map.</text>
+</svg>
